@@ -1,0 +1,2 @@
+#define QUIT 0x1
+#define GETINPUT 0x2
